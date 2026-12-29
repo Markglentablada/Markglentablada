@@ -1,16 +1,47 @@
-## Hi there 👋
 
-<!--
-**Markglentablada/Markglentablada** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Hi there, I'm Mark Glen! 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### IT Support | Web Developer | Programmer
+
+<img src="YOUR_BANNER_IMAGE_URL" width="100%">
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 Bachelor of Science in Information Technology
+- 💻 Interested in IT Support and Web Development
+- 🌱 Currently learning new technologies
+- 🚀 Building projects and improving my skills
+
+## 🛠️ Technical Skills
+
+- HTML, CSS, JavaScript
+- PHP, Python, Java
+- MySQL
+- Windows Troubleshooting
+- Networking and IT Support
+
+## 🚀 My Projects
+
+### Project 1
+Project description goes here.
+
+### Project 2
+Project description goes here.
+
+## 📊 GitHub Statistics
+
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark">
+
+---
+
+<div align="center">
+
+### Thanks for visiting my profile! 
+
+</div>
