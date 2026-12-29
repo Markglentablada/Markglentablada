@@ -28,11 +28,9 @@
 
 ## 🚀 My Projects
 
-### Project 1
-Project description goes here.
+### Project ###
+Mgti Website <a>https://mgti-mactangrains.netlify.app/#home</a>
 
-### Project 2
-Project description goes here.
 
 ## 📊 GitHub Statistics
 
